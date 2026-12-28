@@ -1,1 +1,1 @@
-# proof-of-ownership
+Fluxer: vozy#6767
